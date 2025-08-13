@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block title %}Respuesta - Datos Ingresados{% endblock %}
+
+{% block header_title %}RESPUESTA{% endblock %}
+
+{% block content %}
+<div class="result-container">
+    <h1>Datos ingresados:</h1>
+    <br>
+    <div class="result-item">
+        <strong>Respuesta: {{ data }}</strong>
+    </div>
+    
+    <div style="margin-top: 2rem;">
+        <a href="/" style="text-decoration: none;">
+            <button type="button">Volver al inicio</button>
+        </a>
+    </div>
+</div>
+{% endblock %}

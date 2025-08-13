@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %}BASICO{% endblock %}
+
+{% block header_title %} SISTEMA BÁSICO{% endblock %}
+
+{% block content %}
+<div class="form-container">
+    <h1>BÁSICO</h1>
+    <hr>
+    <form action="agregar_persona" method="POST">
+        <div class="form-group">
+            <input type="text" name="documento" placeholder="Documento">
+            <input type="text" name="nombre" placeholder="Nombre">
+            <input type="text" name="edad" placeholder="Edad">
+            <button type="submit">Ingresar</button>
+        </div>
+    </form>
+
+    {% if data|length > 0 %}
+    <div class="result-container">
+        <h2>Documento: {{ data.documento }}</h2>
+        <h2>Nombre: {{ data.nombre }}</h2>
+        <h2>Edad: {{ data.edad }}</h2>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}
